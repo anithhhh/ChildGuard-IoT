@@ -1,0 +1,10 @@
+{
+  "childguard": {
+    "driverPresent": true,
+    "childPresent": true,
+    "temperature": 33.5,
+    "motionDetected": true,
+    "keyFobConnected": true,
+    "alertActive": false
+  }
+}
